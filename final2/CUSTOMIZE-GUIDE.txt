@@ -1,0 +1,55 @@
+STNLY PORTFOLIO — QUICK CUSTOMIZATION GUIDE
+===========================================
+
+1. CHANGE THE WEBSITE COLORS
+   Open: css/base.css
+   Go to the top of the file and find:
+
+   :root {
+     --orange: #ff6a00;       /* MAIN COLOR */
+     --orange2: #ff8a1f;      /* SECONDARY COLOR */
+     --accent-deep: #ff4d00;  /* DEEP ACCENT / BACKGROUND GLOW */
+   }
+
+   Change only the HEX values. Example yellow theme:
+
+     --orange: #f5c400;
+     --orange2: #ffe066;
+     --accent-deep: #d99a00;
+
+   Example blue theme:
+
+     --orange: #2878ff;
+     --orange2: #65a5ff;
+     --accent-deep: #1453bd;
+
+   The variable names still say orange for compatibility with the existing
+   styles, but they control the site's main accent color. You do not need
+   to rename them.
+
+2. CHANGE DARK / LIGHT BACKGROUND
+   In the same :root block, edit:
+     --bg
+     --bg-glow
+     --text
+     --text2
+
+   For light mode, find :root[data-theme="light"] below it and edit the
+   matching background/text variables there.
+
+3. CHANGE YOUR CONTENT
+   Open: js/data.js
+   This is where you can edit your name-related details, email, phone,
+   social links, education, skills, roles/typewriter words, and projects.
+
+4. CHANGE PHOTOS / LOGO / ICONS
+   Replace the matching files inside assets/images/ and assets/favicon/.
+   Keep the same filenames if you do not want to edit the HTML or JS paths.
+
+5. DARK / LIGHT MODE
+   The existing sun/moon button still switches between dark and light mode.
+   The selected mode is saved in the browser.
+
+TIP:
+   For a quick color change, edit only the three accent HEX values at the
+   top of css/base.css. Save the file and refresh the browser.
